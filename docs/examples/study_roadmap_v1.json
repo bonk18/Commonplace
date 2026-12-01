@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "title": "Programming and mathematics roadmap",
+  "description": "Two parallel study tracks.",
+  "start_date": null,
+  "target_date": null,
+  "resources": [{"title": "Study notes", "type": "text", "url": null, "notes": "Keep notes locally."}],
+  "tracks": [
+    {
+      "title": "Mathematics",
+      "description": "Foundational topics",
+      "phases": [
+        {
+          "title": "Precalculus",
+          "description": "Foundations",
+          "tasks": [
+            {
+              "title": "Complete Precalculus",
+              "description": "Finish the course.",
+              "completed": false,
+              "estimated_hours": 40,
+              "target_date": null,
+              "resources": [{"title": "Professor Leonard", "type": "course", "url": null, "notes": "Precalculus lectures"}]
+            }
+          ]
+        },
+        {"title": "Calculus", "description": "Next topics", "tasks": []}
+      ]
+    },
+    {
+      "title": "Programming",
+      "description": "Coding foundations",
+      "resources": [{"title": "Python documentation", "type": "website", "url": "https://docs.python.org/3/", "notes": "Reference"}],
+      "phases": [
+        {
+          "title": "Python DSA",
+          "description": "",
+          "tasks": [
+            {"title": "Learn arrays and strings", "description": "", "completed": false, "estimated_hours": null, "resources": []},
+            {"title": "Practice problems", "description": "", "completed": false, "resources": [{"title": "Practice notebook", "type": "text", "notes": "Write down solutions."}]}
+          ]
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {"title": "Complete foundational mathematics", "description": "Finish introductory mathematics", "target_date": null, "completed": false}
+  ]
+}

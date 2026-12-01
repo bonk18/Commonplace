@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "title": "Prepare for a local 5K",
+  "description": "Practice running at a comfortable pace.",
+  "target_date": null,
+  "tracks": [
+    {
+      "title": "Running",
+      "description": "Training sessions",
+      "phases": [
+        {
+          "title": "Build consistency",
+          "description": "Run regularly before increasing distance.",
+          "tasks": [
+            {"title": "Complete three easy runs", "description": "Keep a conversational pace.", "completed": false, "estimated_hours": null, "resources": []},
+            {"title": "Run a comfortable 5K", "description": "Finish without worrying about time.", "completed": false, "estimated_hours": null, "resources": []}
+          ]
+        }
+      ]
+    }
+  ],
+  "milestones": []
+}
