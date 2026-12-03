@@ -2,6 +2,16 @@
 
 An offline-first personal workspace for **Habits, Todo, Calendar and Plans**. Commonplace keeps your data on your device in SQLite. No account, cloud service or built-in AI is required. Android is the supported phone target; desktop support is still experimental.
 
+## Install on Android
+
+[![Download the latest APK](https://img.shields.io/badge/Download_for_Android-Latest_APK-087E9B?logo=android&logoColor=white)](https://github.com/bonk18/Commonplace/releases/latest/download/app-release.apk)
+
+1. Download the APK using the button above, or choose a version on the [Releases page](https://github.com/bonk18/Commonplace/releases).
+2. Open the downloaded `app-release.apk` on your Android phone. If prompted, allow **Install unknown apps** for the browser or file manager you used, then confirm the installation.
+3. Open **Commonplace** and follow the skippable first-run tour. The app works offline; reminders require additional Android permissions only if you use them.
+
+Future GitHub releases signed with the same key can update this installation without clearing data. A locally built **debug/profile** APK has a different signature and cannot be replaced by the GitHub APK in place. Export a `.notibak` from **Settings → Backup & restore** before changing installations; do not uninstall an app containing data you want to keep.
+
 ## Screenshots
 
 These screenshots contain **mock data**, not personal records.
