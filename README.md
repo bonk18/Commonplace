@@ -4,9 +4,9 @@ An offline-first personal workspace for **Habits, Todo, Calendar and Plans**. Co
 
 ## Install on Android
 
-[![Download the latest APK](https://img.shields.io/badge/Download_for_Android-Latest_APK-087E9B?logo=android&logoColor=white)](https://github.com/bonk18/Commonplace/releases/latest/download/app-release.apk)
+### [Download Commonplace for Android (latest APK)](https://github.com/bonk18/Commonplace/releases/latest/download/app-release.apk)
 
-1. Download the APK using the button above, or choose a version on the [Releases page](https://github.com/bonk18/Commonplace/releases).
+1. Download the APK using the link above, or choose a version on the [Releases page](https://github.com/bonk18/Commonplace/releases).
 2. Open the downloaded `app-release.apk` on your Android phone. If prompted, allow **Install unknown apps** for the browser or file manager you used, then confirm the installation.
 3. Open **Commonplace** and follow the skippable first-run tour. The app works offline; reminders require additional Android permissions only if you use them.
 
